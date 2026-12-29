@@ -34,7 +34,7 @@ stages:
     outs:
     - path: metrics/baseline.json
       hash: md5
-      md5: 68d26e61f4dfe93f0057a3d88a83d412
+      md5: 05908c576cc046b14cf32f9f4a6c8145
       size: 110
   train:
     cmd: python -m src.train
